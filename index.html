@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>沙丘邮局 · 旅行明信片与寄语创作 | 成人百科导航</title>
+<meta name="theme-color" content="#ede3cb"><meta name="description" content="选一句旅行寄语，写上名字，把落日与驼队保存成一张沙漠明信片。附旅行工具和独立的成人百科入口。">
+<style>
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:20px}
+body{margin:0;color:var(--ink);background:var(--bg);font:16px/1.65 Arial,"PingFang SC","Microsoft YaHei",sans-serif}
+
+h1,h2,h3,p,figure{margin:0}
+h1,h2,h3{line-height:1.25}
+img,svg{display:block}
+img{max-width:100%}
+svg{flex:none}
+
+button,input,textarea,select{font:inherit;color:inherit}
+button,select,input[type=range]{cursor:pointer}
+button{padding:0;border:none;background:none}
+
+a{text-decoration:none;color:inherit}
+a:hover{text-decoration:underline;text-underline-offset:5px}
+button:hover{filter:brightness(1.06)}
+:focus-visible{outline:3px solid var(--focus);outline-offset:4px}
+
+.wrap{width:min(89%,1280px);margin-inline:auto}
+header,.brand,.adult,nav,footer,.links a{display:flex;align-items:center}
+
+header,footer,.links a{justify-content:space-between}
+header{min-height:90px;gap:14px}
+nav{gap:clamp(22px,3vw,44px);font-size:15px}
+nav a{font-weight:700}
+.brand{gap:10px;font-size:23px;font-weight:900;line-height:1.1}
+.brand svg{width:44px;height:44px}
+.adult{gap:9px;min-height:44px;padding:8px 18px;font-weight:bold;white-space:nowrap}
+.adult small{font:bold 12px Arial;border:1px solid;border-radius:4px;padding:2px 4px}
+
+.resources{padding-block:56px}
+.resources h2{font-size:clamp(23px,2.3vw,34px);margin-bottom:23px}
+.links{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:34px}
+.links a{gap:12px;padding:18px 0;border-top:1px solid var(--line)}
+.links b{display:block;font-size:19px;margin-bottom:5px}
+.links span{font-size:15px}
+
+footer{gap:12px;flex-wrap:wrap;border-top:1px solid var(--line);padding-block:24px;font-size:14px}
+footer a{font-weight:bold}
+
+@media(max-width:800px){header{min-height:72px}
+.brand{font-size:19px;gap:6px}
+.brand svg{width:32px;height:32px}
+nav a:not(.adult){display:none}
+.adult{font-size:14px;padding:8px 12px;gap:7px}
+.adult svg{display:none}
+.wrap{width:90%}
+.links{grid-template-columns:1fr;gap:0}
+.resources{padding-block:36px}
+.resources h2{margin-bottom:15px}
+footer{font-size:13px}
+}
+
+@media(max-width:360px){.brand{font-size:17px}
+.adult{padding-inline:9px}
+.brand svg{width:26px}
+}
+
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}
+}
+
+:root{--bg:#ede3cb;--ink:#3b3024;--focus:#a83625;--line:#ac997d;--red:#a83625;--song:'Songti SC','STSong','SimSun',serif}
+body{background-image:radial-gradient(#62431315 .8px,transparent .9px);background-size:5px 5px}
+.wrap{max-width:1240px}
+header{border-bottom:1px solid var(--line)}
+.brand{color:var(--red);font:900 26px var(--song);letter-spacing:.07em}
+.adult{background:#224154;color:white;border-radius:3px}
+
+.desk{display:grid;grid-template-columns:1.42fr 1fr;gap:7%;align-items:center;padding-block:clamp(55px,5.2vw,90px)}
+figure{position:relative;transform:rotate(-3deg);box-shadow:1px 3px 3px #52320d30,4px 20px 32px #53371130;background:#fff9ea}
+
+canvas{width:100%;height:auto;display:block}
+figure:after{content:'';position:absolute;top:-13px;left:38%;width:26%;height:31px;background:repeating-linear-gradient(90deg,#d8bd7b8f 0 4px,#cfb57096 4px 7px);transform:rotate(7deg);clip-path:polygon(0 0,100% 0,98% 14%,100% 28%,98% 44%,100% 67%,98% 84%,99% 100%,0 100%,2% 80%,0 60%,2% 40%,0 22%,1% 10%)}
+
+h1{font:600 clamp(33px,3.15vw,53px)/1.36 var(--song);margin:8px 0 20px;letter-spacing:.015em}
+.byline{display:flex;align-items:center;gap:13px;color:var(--red);font:italic 20px Georgia}
+.byline:before{content:'';height:1px;width:44px;background:var(--red)}
+.names{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+form{min-width:0}
+label{font-size:14px;display:block;font-weight:bold}
+input,textarea{border:0;border-bottom:1px solid #8e806d;width:100%;padding:8px 0;border-radius:0;background:transparent;font:18px/1.7 var(--song)}
+input:focus,textarea:focus{outline:none;box-shadow:0 2px var(--red)}
+.tools{display:flex;align-items:center;justify-content:space-between;margin-top:20px}
+.tools button{font-size:14px;color:var(--red);padding:6px 1px;font-weight:bold;text-decoration:underline;text-underline-offset:4px}
+
+textarea{resize:vertical;min-height:112px;vertical-align:top;line-height:34px;background:repeating-linear-gradient(transparent 0 33px,#b4a586 33px 34px);padding:0 0 3px;border:0}
+#count{text-align:right;font-size:13px;color:#66523d;display:block}
+.save{margin-top:12px;background:#a83625;color:#fffbef;border-radius:4px;width:100%;height:55px;font-weight:bold;display:flex;gap:12px;justify-content:center;align-items:center}
+.save:disabled{opacity:.65}
+.small{font-size:13px;color:#66523d;text-align:center;margin-top:8px}
+.resources{border-top:1px solid var(--line);padding-top:38px}
+.resources h2{font-family:var(--song)}
+.links b{color:#224154}
+.links svg{color:var(--red)}
+.links a{border-top-style:dashed}
+footer{font-family:var(--song)}
+
+@media(max-width:920px){.desk{gap:5%;grid-template-columns:1.15fr 1fr}
+h1{font-size:30px}
+}
+
+@media(max-width:780px){.desk{display:flex;flex-direction:column;padding:42px 0 36px;gap:37px}
+.desk>*{width:100%;max-width:520px}
+figure{transform:rotate(-2deg);width:96%!important}
+.brand{font-size:21px}
+.byline{font-size:18px}
+h1{margin:6px 0 16px;font-size:clamp(29px,7.8vw,38px)}
+.names{gap:18px}
+.tools{margin-top:16px}
+.resources{padding-top:30px}
+.save{margin-top:8px}
+}
+
+@media(max-width:360px){.brand{font-size:18px}
+}
+
+</style></head><body id="top">
+<header class="wrap"><a class="brand" href="#top"><svg viewBox="0 0 46 46" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.1"><circle cx="23" cy="23" r="21"/><circle cx="26" cy="15" r="5" fill="currentColor"/><path d="M3 27q13-15 30 4l6 4M11 39q10-17 32-16M6 32l9-2"/></svg>沙丘邮局</a><nav aria-label="主导航"><a href="#note">写明信片</a><a href="#more">旅行工具</a><a class="adult" href="https://chengrenbaike.com/" target="_blank" rel="noopener noreferrer">成人百科 <small>18+</small><svg width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a></nav></header>
+<main>
+<section class="desk wrap">
+<figure><canvas id="front" width="1500" height="1310" role="img" aria-label="落日下的沙丘与驼队，明信片文字会随右侧输入更新">沙丘与驼队明信片</canvas></figure>
+<form id="note">
+<div class="byline" lang="en">Postcards from the dunes</div>
+<h1>写一张沙漠明信片</h1>
+<div class="names"><div><label for="to">寄给</label><input id="to" maxlength="10" value="远方的你" autocomplete="off"></div><div><label for="from">署名</label><input id="from" maxlength="10" value="旅人" autocomplete="off"></div></div>
+<div class="tools"><label for="words">明信片寄语</label><button type="button" id="another">换一句寄语</button></div>
+<textarea id="words" maxlength="56" rows="3" required>太阳慢慢沉下去，沙丘的影子一直伸到脚边。真想让你也看看这里的黄昏。</textarea><output id="count" for="words"></output>
+<button class="save" type="submit" disabled><svg aria-hidden="true" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v13M6 9l6 6 6-6M3 15v6h18v-6"/></svg>保存明信片</button>
+<p class="small" role="status">保存为 PNG 图片，文字仅在本机处理。</p>
+</form></section>
+<section class="wrap resources" id="more"><h2>下一站，去哪里？</h2><div class="links">
+<a href="https://www.dili360.com/" target="_blank" rel="noopener noreferrer"><span><b>中国国家地理</b>读一篇关于沙漠与绿洲的旅行故事</span><svg width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+<a href="https://earth.google.com/web/" target="_blank" rel="noopener noreferrer"><span><b>Google 地球</b>从高空看看沙丘的纹理</span><svg width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+<a href="https://www.weather.com.cn/" target="_blank" rel="noopener noreferrer"><span><b>中国天气网</b>出发前查目的地的天气</span><svg width="18" height="18" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" fill="none" aria-hidden="true"><path d="M5 19 19 5M5 5h14v14"/></svg></a>
+</div></section></main>
+<footer class="wrap"><span>沙丘邮局　明信片仅供下载，不会实际寄出。</span><a href="#top">回到顶部 ↑</a></footer>
+<script>
+const $=s=>document.querySelector(s),card=$('#front'),pen=card.getContext('2d'),pic=new Image(),words=$('#words');
+const phrases=[words.value,'今天跟着驼铃走了很远。风把脚印抹平了，却留下满天的星星。','傍晚的沙子有点凉，坐在上面发了一会儿呆。等回去，我们也找个地方看看日落吧。','在沙丘背面躲风时，我想起那年一起赶过的末班车。下一段路，想和你一起走。'];
+let phrase=0,ready=false;
+const font='"Songti SC", SimSun, serif';
+function paint(){
+ $('#count').value=words.value.length+' / 56';
+ pen.fillStyle='#fffaed';pen.fillRect(0,0,1500,1310);
+ if(!ready)return;
+ pen.drawImage(pic,40,40,1420,865);
+ const to=$('#to').value.trim(),from=$('#from').value.trim(),message=words.value.trim().replace(/\s+/g,' ');
+ pen.fillStyle='#8d3420';pen.font='bold 42px '+font;
+ pen.fillText(to?'致 '+to:'致远方',60,987,950);
+ pen.fillStyle='#392f29';pen.font='42px '+font;
+ let lines=[],line='';
+ for(const char of message){
+  if(pen.measureText(line+char).width>1060&&!/[，。？！、；：）”》…,.!?]/.test(char)){
+   lines.push(line);line=''
+  }
+  line+=char
+ }
+ lines.push(line);
+ lines.forEach((s,i)=>pen.fillText(s,60,1061+i*62,1090));
+ pen.textAlign='right';pen.font='38px '+font;pen.fillText(from?'— '+from:'',1435,1261,680);
+ pen.textAlign='left';pen.fillStyle='#69533e';pen.font='italic 32px Georgia';pen.fillText('Postcards from the dunes',60,1261);
+ pen.save();pen.translate(1315,1030);pen.rotate(.19);pen.fillStyle=pen.strokeStyle='#a83625';pen.lineWidth=5;pen.textAlign='center';
+ for(const r of [104,94]){pen.beginPath();pen.arc(0,0,r,0,Math.PI*2);pen.stroke()}
+ pen.font='bold 32px '+font;pen.fillText('沙丘邮局',0,-23);pen.beginPath();pen.moveTo(-75,-5);pen.lineTo(75,-5);pen.stroke();
+ pen.font='bold 21px Georgia';pen.fillText(new Date().toLocaleDateString('sv-SE'),0,26);pen.font='22px Georgia';pen.fillText('✧',0,63);pen.restore();
+ card.setAttribute('aria-label','夕阳中的驼队。致'+to+'，'+message+' '+from);
+}
+pic.onload=()=>{ready=true;paint();$('.save').disabled=false};
+pic.onerror=()=>$('.small').textContent='图片未加载，请刷新重试。';
+pic.src='dune.jpg';paint();
+function refresh(){paint();if(ready)$('.small').textContent='保存为 PNG 图片，文字仅在本机处理。'}
+$('#note').oninput=refresh;
+$('#another').onclick=()=>{phrase=(phrase+1)%phrases.length;words.value=phrases[phrase];refresh()};
+$('#note').onsubmit=e=>{
+ e.preventDefault();
+ if(!words.value.trim()){words.focus();$('.small').textContent='请写一句寄语。';return}
+ paint();
+ card.toBlob(blob=>{if(!blob){$('.small').textContent='保存未成功，请稍后重试。';return}
+ const a=document.createElement('a');a.download='沙丘邮局.png';a.href=URL.createObjectURL(blob);a.click();setTimeout(()=>URL.revokeObjectURL(a.href),10000);
+ $('.small').textContent='已生成明信片，可在下载列表查看。'
+ },'image/png')
+};
+</script>
+</body></html>
